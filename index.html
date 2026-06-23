@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Museum of Art Through Time</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div id="blocker">
+    <div id="instructions">
+      <h1>Museum of Art Through Time</h1>
+      <p>Four rooms. Four movements. Walk through history.</p>
+      <p class="cta">Click to enter</p>
+      <div class="controls-hint">
+        <span>W A S D — move</span>
+        <span>Mouse — look</span>
+        <span>Walk close to a painting to learn more</span>
+      </div>
+    </div>
+  </div>
+
+  <div id="info-panel" class="hidden">
+    <button id="close-panel">✕</button>
+    <p id="info-movement"></p>
+    <h2 id="info-title"></h2>
+    <p id="info-artist"></p>
+    <p id="info-year"></p>
+    <p id="info-description"></p>
+  </div>
+
+  <div id="crosshair"></div>
+  <div id="room-label"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/PointerLockControls.js"></script>
+  <script src="artwork.js"></script>
+  <script src="rooms.js"></script>
+  <script src="museum.js"></script>
+</body>
+</html>
